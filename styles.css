@@ -143,6 +143,12 @@ body {
     color: #4a5568;
     margin-bottom: 5px;
 }
+.job-details ul {
+    list-style: disc;
+    padding-left: 20px;
+    font-size: 13px;
+    color: #4a5568;
+}
 
 /* skills */
 .skill-bar {
