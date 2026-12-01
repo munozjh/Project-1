@@ -13,7 +13,7 @@ A clean, modern, and responsive two-column online Curriculum Vitae built using s
 - **Responsive Design:** Adapts seamlessly across desktop, tablet, and mobile viewports using CSS media queries (`@media`).
 - **Interactive & Functional Elements:** 
   - Visual skill progress bars categorized by domain (*Networking & Security* and *Software Development*).
-  - Direct PDF resume download button (`cv_jm.pdf`).
+  - Direct PDF resume download button (`cv_jmc2.pdf`).
   - Direct email action button (`mailto:`) and external LinkedIn link.
   - Subtle CSS hover transitions on interactive buttons.
 - **Privacy-First:** Uses non-sensitive placeholder contact information suitable for public repository hosting.
@@ -28,5 +28,5 @@ A clean, modern, and responsive two-column online Curriculum Vitae built using s
 ├── index.html      # Main HTML document structure
 ├── styles.css      # Stylesheet with Grid/Flexbox layout and responsive rules
 ├── foto.avif       # Profile image
-├── cv_jm.pdf       # Downloadable PDF version of the CV
+├── cv_jmc2.pdf     # Downloadable PDF version of the CV
 └── README.md       # Project documentation

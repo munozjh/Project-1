@@ -189,21 +189,12 @@ body {
 .button-section {
     text-align: center;
     margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
-.download-button {
-    background-color: #0c2340;
-    color: #ffffff;
-    border: none;
-    padding: 10px 20px;
-    font-size: 14px;
-    cursor: pointer;
-    border-radius: 4px;
-    transition: background-color 0.3s ease;
-}
-.download-button:hover {
-    background-color: #1a3a5a;
-}
-/*Contact Button*/
+.download-button,
 .contact-button {
     background-color: #0c2340;
     color: #ffffff;
@@ -212,8 +203,10 @@ body {
     font-size: 14px;
     cursor: pointer;
     border-radius: 4px;
+    text-decoration: none;
     transition: background-color 0.3s ease;
 }
+.download-button:hover,
 .contact-button:hover {
     background-color: #1a3a5a;
 }
